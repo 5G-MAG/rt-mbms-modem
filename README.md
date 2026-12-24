@@ -385,7 +385,7 @@ The API is available only while the *MBMS Modem* is running.
 
 #### API commands
 
-See the [API documentation](https://5g-mag.github.io/rt-mbms-modem/) for the *MBMS Modem*.
+The API documentation is generated from the source with Doxygen: run `doxygen Doxyfile` in the repository root and open `html/index.html`.
 
 #### Securing the RESTful API interface
 
